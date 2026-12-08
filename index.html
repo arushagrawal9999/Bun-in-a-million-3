@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Burgers, Wraps & Thick Shakes | Bun in a Million — Jabalpur</title>
+  <meta name="description" content="Bun in a Million at 303, Mall Rd, South Civil Lines, Jabalpur. Handcrafted burgers, spicy wraps, loaded appetizers, and thick shakes for your crew.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/animations.css">
+</head>
+<body>
+
+  <!-- SMOOTH SCROLL PROGRESS BAR -->
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- STICKY CHARCOAL & CHEDDAR GOLD HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Bun in a Million Home">
+        <img src="./assets/icons/logo.png" onerror="this.onerror=null;this.src='./assets/icons/logo.svg'" alt="Bun in a Million Jabalpur">
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <button type="button" class="nav-link " id="megaMenuTrigger" aria-expanded="false">
+          Menu
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <a href="pages/gallery.html" class="nav-link ">Gallery</a>
+        <a href="pages/about.html" class="nav-link ">About</a>
+        <a href="pages/booking.html" class="nav-link ">Booking</a>
+        <a href="pages/contact.html" class="nav-link ">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-pill-btn" data-open-search aria-label="Search menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <a href="pages/menu.html" class="btn btn-outline-light">Full Menu</a>
+        <a href="pages/booking.html" class="btn btn-gold">
+          Book a Table
+          <span class="caret-icon">→</span>
+        </a>
+        <button type="button" class="icon-pill-btn mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- MEGA-MENU DROPDOWN -->
+    <div class="mega-menu" id="megaMenu">
+      <div class="container mega-grid">
+        <div>
+          <p class="mega-col-title">Menu Categories</p>
+          <div class="mega-cat-list">
+            <a href="pages/menu.html?cat=burgers" class="mega-cat-item">
+              <span class="mega-cat-left">
+                <img src="./assets/images/butter-chicken-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/butter-chicken-burger.svg'" alt="Burgers" class="mega-thumb">
+                <span>Signature Burgers</span>
+              </span>
+              <span>→</span>
+            </a>
+            <a href="pages/menu.html?cat=wraps" class="mega-cat-item">
+              <span class="mega-cat-left">
+                <img src="./assets/images/crispy-chicken-wrap.jpg" onerror="this.onerror=null;this.src='./assets/images/crispy-chicken-wrap.svg'" alt="Wraps" class="mega-thumb">
+                <span>Grilled &amp; Crispy Wraps</span>
+              </span>
+              <span>→</span>
+            </a>
+            <a href="pages/menu.html?cat=appetizers" class="mega-cat-item">
+              <span class="mega-cat-left">
+                <img src="./assets/images/double-cheese-fries.jpg" onerror="this.onerror=null;this.src='./assets/images/double-cheese-fries.svg'" alt="Appetizers" class="mega-thumb">
+                <span>Loaded Fries &amp; Appetizers</span>
+              </span>
+              <span>→</span>
+            </a>
+            <a href="pages/menu.html?cat=combos" class="mega-cat-item">
+              <span class="mega-cat-left">
+                <img src="./assets/images/spicy-paneer-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/spicy-paneer-burger.svg'" alt="Thick Shakes" class="mega-thumb">
+                <span>Thick Ice Cream Shakes</span>
+              </span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="mega-col-title">Craving &amp; Social Links</p>
+          <div class="mega-cat-list">
+            <a href="pages/menu.html?cat=all" class="mega-cat-item"><span>All Menu Items (17+)</span><span>→</span></a>
+            <a href="pages/menu.html?cat=combos" class="mega-cat-item"><span>Squad Combos For Two</span><span>→</span></a>
+            <a href="pages/booking.html" class="mega-cat-item"><span>Reserve Civil Lines Booth</span><span>→</span></a>
+            <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="mega-cat-item"><span>@bun.in.a.million Instagram ↗</span><span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="mega-featured-card">
+          <div>
+            <span class="eyebrow" style="color:var(--accent-gold);margin-bottom:0.35rem;">Civil Lines House Hit</span>
+            <h3 class="title-sm" style="color:var(--ink-on-dark);">Butter Chicken Burger</h3>
+            <p style="font-size:0.86rem;color:rgba(252,248,241,0.78);margin-top:0.35rem;">Crispy fried chicken glazed in velvety makhani gravy with mint mayo &amp; pickled onions.</p>
+          </div>
+          <img src="./assets/images/butter-chicken-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/butter-chicken-burger.svg'" alt="Butter Chicken Burger">
+          <a href="pages/menu.html?cat=burgers" class="btn btn-gold" style="width:100%;">Explore Burgers <span class="caret-icon">→</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- LIVE SEARCH DRAWER -->
+  <div class="search-drawer" id="searchDrawer" role="dialog" aria-modal="true" aria-label="Search Menu">
+    <div class="search-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <strong style="font-family:var(--font-display);font-size:1.25rem;">Search Bun in a Million</strong>
+        <button type="button" id="closeSearchBtn" class="icon-pill-btn" aria-label="Close Search">✕</button>
+      </div>
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input type="text" id="liveSearchInput" placeholder="Search burgers, paneer, wraps, fries, Kit Kat shake...">
+      </div>
+      <div class="search-results-list" id="liveSearchResults"></div>
+    </div>
+  </div>
+
+  <main>
+    
+  <!-- HERO SHOWCASE SECTION (Charcoal + Cheddar Gold Burger Lounge Aesthetic) -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-frame">
+        <img src="./assets/icons/sparkle.svg" alt="" class="sparkle-decor sparkle-1 animate-sparkle">
+        <img src="./assets/icons/sparkle.svg" alt="" class="sparkle-decor sparkle-2 animate-sparkle-delay">
+
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge-pill">
+              <span class="hero-badge-dot"></span>
+              <span>Open Daily 11:30 AM – 11:30 PM • South Civil Lines</span>
+            </div>
+            <h1 class="display-xl hero-title">
+              Big Buns, Thick Shakes &amp; <span class="highlight-word">Zero</span> Boring Bites.
+            </h1>
+            <p class="lead-text hero-subtitle">
+              Welcome to Jabalpur's signature burger &amp; shake hangout at 303 Mall Rd. Hand-toasted brioche, crispy patties, spicy wraps, and thick shakes built for your entire crew.
+            </p>
+            <div class="hero-cta-row">
+              <a href="pages/menu.html" class="btn btn-gold">
+                Explore Full Menu
+                <span class="caret-icon">→</span>
+              </a>
+              <a href="pages/booking.html" class="btn btn-flame">
+                Reserve a Booth
+                <span class="caret-icon">→</span>
+              </a>
+            </div>
+            <div class="hero-meta-strip">
+              <div class="hero-meta-item">⭐ <strong>4.3 / 5</strong> (2,600+ Local Ratings)</div>
+              <div class="hero-meta-item">🍔 <strong>₹300</strong> Avg. for Two</div>
+              <div class="hero-meta-item">📍 <strong>303, Mall Rd</strong>, Jabalpur</div>
+            </div>
+          </div>
+
+          <div class="hero-visual-stage">
+            <div class="hero-showcase-card">
+              <div class="hero-img-wrap">
+                <img class="hero-slide-layer is-active" src="./assets/images/butter-chicken-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/butter-chicken-burger.svg'" alt="Butter Chicken Burger">
+                <img class="hero-slide-layer" src="./assets/images/classic-fried-chicken-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/classic-fried-chicken-burger.svg'" alt="Mac N Cheese Overload Burger">
+                <img class="hero-slide-layer" src="./assets/images/spicy-paneer-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/spicy-paneer-burger.svg'" alt="Kit Kat Crunch Thick Shake">
+                <span class="hero-floating-tag" id="heroSlideBadge">4.6 ★ Rated Hit</span>
+                <span class="hero-price-pill" id="heroSlidePrice">₹189</span>
+              </div>
+              <div class="hero-card-footer">
+                <div>
+                  <h2 class="title-sm" id="heroSlideTitle">Butter Chicken Burger</h2>
+                  <p id="heroSlideDesc" style="font-size:0.86rem;color:rgba(252,248,241,0.78);margin-top:0.25rem;">Indulge in a delectable burger packed with rich, flavorful butter chicken for a truly satisfying dining experience.</p>
+                </div>
+              </div>
+            </div>
+            <div class="hero-slider-dots" role="tablist" aria-label="Featured dishes">
+              <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+              <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+              <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEDDAR GOLD INFINITE MARQUEE -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span>Burgers Done Better</span><span class="marquee-bullet"></span><span>Freshly Grilled at 303 Mall Rd, Jabalpur</span><span class="marquee-bullet"></span></div>
+      <div class="marquee-item"><span>Hand-Spun Thick Shakes</span><span class="marquee-bullet"></span><span>Crispy Wraps &amp; Double Cheese Fries</span><span class="marquee-bullet"></span></div>
+      <div class="marquee-item"><span>Burgers Done Better</span><span class="marquee-bullet"></span><span>Freshly Grilled at 303 Mall Rd, Jabalpur</span><span class="marquee-bullet"></span></div>
+      <div class="marquee-item"><span>Hand-Spun Thick Shakes</span><span class="marquee-bullet"></span><span>Crispy Wraps &amp; Double Cheese Fries</span><span class="marquee-bullet"></span></div>
+    </div>
+  </div>
+
+  <!-- MOST POPULAR MENU FILTERED GRID -->
+  <section class="section-block">
+    <div class="container">
+      <div class="section-header-row" data-reveal>
+        <div>
+          <span class="eyebrow">Crowd Favorites</span>
+          <h2 class="display-lg">Most Popular Cravings</h2>
+        </div>
+        <a href="pages/menu.html" class="btn btn-dark">
+          View Complete Menu
+          <span class="caret-icon">→</span>
+        </a>
+      </div>
+
+      <div class="filter-pills-bar" id="homeFilterBar" data-reveal>
+        <button type="button" class="filter-pill active" data-category="all">All Bestsellers</button>
+        <button type="button" class="filter-pill" data-category="burgers">Burgers</button>
+        <button type="button" class="filter-pill" data-category="wraps">Wraps</button>
+        <button type="button" class="filter-pill" data-category="appetizers">Appetizers</button>
+        <button type="button" class="filter-pill" data-category="combos">Combos</button>
+      </div>
+
+      <div class="cards-grid" id="homePopularGrid"></div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY SPLIT -->
+  <section class="section-block story-split-section">
+    <div class="container story-split-grid">
+      <div data-reveal>
+        <span class="eyebrow">Our Civil Lines Story</span>
+        <h2 class="display-lg" style="margin-bottom:1.35rem;">
+          Rooted in Flavor,
+          <img src="./assets/images/classic-fried-chicken-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/classic-fried-chicken-burger.svg'" alt="Cheesy Burger" class="inline-pill-photo">
+          built for your crew.
+        </h2>
+        <p class="lead-text" style="margin-bottom:1.25rem;">
+          Whether you are unwinding after college lectures, celebrating a birthday with your squad, or hunting for a late-night butter chicken burger run on Mall Road—Bun in a Million is your second living room.
+        </p>
+        <p style="color:var(--ink-secondary);margin-bottom:2rem;">
+          Every bun is butter-toasted to order, every paneer and chicken patty is seasoned with our in-house spice blend, and every shake is spun thick enough to require a spoon.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.9rem;">
+          <a href="pages/about.html" class="btn btn-gold">Read Our Story <span class="caret-icon">→</span></a>
+          <a href="pages/gallery.html" class="btn btn-outline">See Inside The Cafe <span class="caret-icon">→</span></a>
+        </div>
+      </div>
+
+      <div class="story-collage" data-reveal data-reveal-delay="2">
+        <img src="./assets/images/cafe-outlet-jabalpur.jpg" onerror="this.onerror=null;this.src='./assets/images/cafe-outlet-jabalpur.svg'" alt="Bun in a Million Hangout Ambience" class="story-main-img">
+        <img src="./assets/stickers/sticker-jabalpur.svg" alt="303 Mall Rd Jabalpur" class="story-floating-sticker animate-spin-slow">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S HAPPENING AT BUN IN A MILLION -->
+  <section class="section-block">
+    <div class="container">
+      <div class="section-header-row" data-reveal>
+        <div>
+          <span class="eyebrow">What's Happening</span>
+          <h2 class="display-lg">The World of Bun in a Million</h2>
+        </div>
+        <a href="pages/booking.html" class="btn btn-outline">Plan a Hangout <span class="caret-icon">→</span></a>
+      </div>
+
+      <div class="events-grid">
+        <article class="event-card" data-reveal>
+          <div class="event-card-img">
+            <img src="./assets/images/double-trouble-fried-combo.jpg" onerror="this.onerror=null;this.src='./assets/images/double-trouble-fried-combo.svg'" alt="Squad Combos">
+          </div>
+          <div class="event-card-content">
+            <div class="event-meta"><span>Squad Deals</span><span>•</span><span>Daily 12 PM – 5 PM</span></div>
+            <h3 class="title-sm">After-College Buddy Combos</h3>
+            <p style="font-size:0.92rem;color:var(--ink-secondary);flex:1;">Two signature burgers, a mountain of peri-peri fries, and chilled drinks starting at ₹479—split the bill, double the feast.</p>
+            <a href="pages/menu.html?cat=combos" style="font-weight:800;color:var(--accent-orange);font-size:0.9rem;">Explore Combos →</a>
+          </div>
+        </article>
+
+        <article class="event-card" data-reveal data-reveal-delay="1">
+          <div class="event-card-img">
+            <img src="./assets/images/peri-peri-chicken-wings.jpg" onerror="this.onerror=null;this.src='./assets/images/peri-peri-chicken-wings.svg'" alt="Thick Shakes">
+          </div>
+          <div class="event-card-content">
+            <div class="event-meta"><span>Dessert Bar</span><span>•</span><span>New Drop</span></div>
+            <h3 class="title-sm">Loaded Jar Shakes &amp; Brownie Swirls</h3>
+            <p style="font-size:0.92rem;color:var(--ink-secondary);flex:1;">From crushed Kit Kat crunch to salted caramel pretzel swirls, cool down Jabalpur afternoons with our hand-spun shakes.</p>
+            <a href="pages/menu.html?cat=combos" style="font-weight:800;color:var(--accent-orange);font-size:0.9rem;">See Shake Menu →</a>
+          </div>
+        </article>
+
+        <article class="event-card" data-reveal data-reveal-delay="2">
+          <div class="event-card-img">
+            <img src="./assets/images/cafe-outlet-jabalpur.jpg" onerror="this.onerror=null;this.src='./assets/images/cafe-outlet-jabalpur.svg'" alt="Group Table Booking">
+          </div>
+          <div class="event-card-content">
+            <div class="event-meta"><span>303 Mall Rd</span><span>•</span><span>Open Till 11:30 PM</span></div>
+            <h3 class="title-sm">Birthday Booths &amp; Group Tables</h3>
+            <p style="font-size:0.92rem;color:var(--ink-secondary);flex:1;">Got a group of 6 to 15? Reserve our corner booth in South Civil Lines ahead of time with zero waiting.</p>
+            <a href="pages/booking.html" style="font-weight:800;color:var(--accent-orange);font-size:0.9rem;">Book Your Booth →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROTATING MANDALA CATEGORY STRIP -->
+  <section class="mandala-strip">
+    <div class="container mandala-grid">
+      <a href="pages/menu.html?cat=burgers" class="mandala-item">
+        <img src="./assets/icons/mandala.svg" alt="" class="mandala-icon">
+        <div>
+          <strong class="title-sm" style="display:block;font-size:1.1rem;color:var(--accent-gold);">Burgers</strong>
+          <span style="font-size:0.82rem;color:rgba(252,248,241,0.75);">15+ Veg &amp; Chicken Burgers</span>
+        </div>
+      </a>
+      <a href="pages/menu.html?cat=wraps" class="mandala-item">
+        <img src="./assets/icons/mandala.svg" alt="" class="mandala-icon">
+        <div>
+          <strong class="title-sm" style="display:block;font-size:1.1rem;color:var(--accent-gold);">Wraps</strong>
+          <span style="font-size:0.82rem;color:rgba(252,248,241,0.75);">Grilled &amp; Crispy Tortillas</span>
+        </div>
+      </a>
+      <a href="pages/menu.html?cat=appetizers" class="mandala-item">
+        <img src="./assets/icons/mandala.svg" alt="" class="mandala-icon">
+        <div>
+          <strong class="title-sm" style="display:block;font-size:1.1rem;color:var(--accent-gold);">Appetizers</strong>
+          <span style="font-size:0.82rem;color:rgba(252,248,241,0.75);">Cheese Fries, Nachos &amp; Wings</span>
+        </div>
+      </a>
+      <a href="pages/menu.html?cat=combos" class="mandala-item">
+        <img src="./assets/icons/mandala.svg" alt="" class="mandala-icon">
+        <div>
+          <strong class="title-sm" style="display:block;font-size:1.1rem;color:var(--accent-gold);">Thick Shakes</strong>
+          <span style="font-size:0.82rem;color:rgba(252,248,241,0.75);">Double Trouble &amp; Fried Combos</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- STAY IN TOUCH SOCIAL GALLERY (@bun.in.a.million & Google Maps Photos) -->
+  <section class="section-block">
+    <div class="container">
+      <div class="social-header" data-reveal>
+        <div>
+          <span class="eyebrow">Stay in Touch</span>
+          <h2 class="display-lg">Follow @bun.in.a.million</h2>
+        </div>
+        <div class="social-links-row">
+          <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="btn btn-gold">Instagram Feed ↗</a>
+          <a href="https://maps.app.goo.gl/CeYvcRKA2i21X98h9" target="_blank" rel="noopener" class="btn btn-dark">Google Maps Photos ↗</a>
+          <a href="https://wa.me/919967412613" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Us ↗</a>
+        </div>
+      </div>
+
+      <div class="social-grid" data-reveal>
+        <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="social-tile">
+          <img src="./assets/images/butter-chicken-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/butter-chicken-burger.svg'" alt="Butter Chicken Burger">
+          <div class="social-overlay">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--accent-gold);">@bun.in.a.million</span>
+            <strong>Butter Chicken Burger</strong>
+            <span style="font-size:0.8rem;margin-top:0.25rem;">View on Instagram ↗</span>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="social-tile">
+          <img src="./assets/images/spicy-paneer-burger.jpg" onerror="this.onerror=null;this.src='./assets/images/spicy-paneer-burger.svg'" alt="Kit Kat Shake">
+          <div class="social-overlay">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--accent-gold);">@bun.in.a.million</span>
+            <strong>Spicy Paneer Burger</strong>
+            <span style="font-size:0.8rem;margin-top:0.25rem;">View on Instagram ↗</span>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="social-tile">
+          <img src="./assets/images/double-cheese-fries.jpg" onerror="this.onerror=null;this.src='./assets/images/double-cheese-fries.svg'" alt="Double Cheese Fries">
+          <div class="social-overlay">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--accent-gold);">@bun.in.a.million</span>
+            <strong>Double Cheese Fries</strong>
+            <span style="font-size:0.8rem;margin-top:0.25rem;">View on Instagram ↗</span>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="social-tile">
+          <img src="./assets/images/crispy-chicken-wrap.jpg" onerror="this.onerror=null;this.src='./assets/images/crispy-chicken-wrap.svg'" alt="Crispy Chicken Wrap">
+          <div class="social-overlay">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--accent-gold);">@bun.in.a.million</span>
+            <strong>Crispy Chicken Wrap</strong>
+            <span style="font-size:0.8rem;margin-top:0.25rem;">View on Instagram ↗</span>
+          </div>
+        </a>
+        <a href="https://maps.app.goo.gl/CeYvcRKA2i21X98h9" target="_blank" rel="noopener" class="social-tile">
+          <img src="./assets/images/cafe-outlet-jabalpur.jpg" onerror="this.onerror=null;this.src='./assets/images/cafe-outlet-jabalpur.svg'" alt="Civil Lines Ambience">
+          <div class="social-overlay">
+            <span style="font-size:0.75rem;font-weight:800;color:var(--accent-gold);">Google Maps</span>
+            <strong>303 Mall Rd Nights</strong>
+            <span style="font-size:0.8rem;margin-top:0.25rem;">See Real Cafe Photos ↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- NEWSLETTER BANNER & DIE-CUT STICKERS -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box" data-reveal>
+        <div>
+          <span class="eyebrow" style="color:var(--accent-gold);">Join The Jabalpur Burger Club</span>
+          <h2 class="display-md" style="margin-bottom:0.75rem;">Spice Up Your Cravings</h2>
+          <p style="color:rgba(252,248,241,0.92);margin-bottom:1.5rem;max-width:480px;">Get secret menu drops, college-hour combo codes, and weekend shake specials straight from 303 Mall Rd.</p>
+          <form class="newsletter-form js-newsletter-form">
+            <div class="newsletter-input-group">
+              <input type="email" required placeholder="Enter your email address..." aria-label="Email address">
+              <button type="submit" class="btn btn-dark">Join Club <span class="caret-icon">→</span></button>
+            </div>
+            <p class="newsletter-feedback" style="font-size:0.84rem;font-weight:700;color:var(--accent-gold);"></p>
+          </form>
+        </div>
+        <div class="sticker-cluster">
+          <img src="./assets/stickers/sticker-jabalpur.svg" alt="303 Mall Rd Jabalpur Sticker">
+          <img src="./assets/stickers/sticker-fresh.svg" alt="100% Fresh Handcrafted Buns Sticker">
+          <img src="./assets/stickers/sticker-chill.svg" alt="Chill and Grill Sticker">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MULTI-COLUMN FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-hashtag-strip">
+      <div class="footer-hashtag-track">
+        <span>#buninamillion</span>
+        <span class="accent">#jabalpurfoodie</span>
+        <span>#civillineschill</span>
+        <span class="accent">#bigbunsthickshakes</span>
+        <span>#buninamillion</span>
+        <span class="accent">#jabalpurfoodie</span>
+        <span>#civillineschill</span>
+        <span class="accent">#bigbunsthickshakes</span>
+      </div>
+    </div>
+
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" style="display:inline-block;margin-bottom:1.1rem;">
+          <img src="./assets/icons/logo.png" onerror="this.onerror=null;this.src='./assets/icons/logo.svg'" alt="Bun in a Million" style="height:46px;">
+        </a>
+        <p style="font-size:0.92rem;color:rgba(252,248,241,0.78);max-width:300px;">Jabalpur's favorite hangout for handcrafted burgers, fiery wraps, loaded fries, and ultra-thick shakes.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/menu.html">Full Menu</a></li>
+          <li><a href="pages/gallery.html">Photo Gallery</a></li>
+          <li><a href="pages/about.html">Our Story</a></li>
+          <li><a href="pages/booking.html">Book a Table</a></li>
+          <li><a href="pages/contact.html">Contact &amp; Map</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cravings</h4>
+        <ul class="footer-links">
+          <li><a href="pages/menu.html?cat=burgers">Veg &amp; Chicken Burgers</a></li>
+          <li><a href="pages/menu.html?cat=wraps">Grilled Wraps</a></li>
+          <li><a href="pages/menu.html?cat=appetizers">Cheese Fries &amp; Sides</a></li>
+          <li><a href="pages/menu.html?cat=combos">Thick Shakes</a></li>
+          <li><a href="pages/menu.html?cat=combos">Squad Combos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <ul class="footer-links">
+          <li>📍 303, Mall Rd, South Civil Lines, Jabalpur, MP 482001</li>
+          <li>📞 <a href="tel:+919967412613">+91 99674 12613</a></li>
+          <li>🕒 Mon – Sun: 11:30 AM – 11:30 PM</li>
+          <li>📸 <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener">@bun.in.a.million</a></li>
+          <li>🗺️ <a href="https://maps.app.goo.gl/CeYvcRKA2i21X98h9" target="_blank" rel="noopener">Open Google Maps Photos ↗</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Bun in a Million, Jabalpur. All rights reserved.</span>
+      <span>Crafted in Charcoal &amp; Cheddar Gold for Civil Lines burger lovers.</span>
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
